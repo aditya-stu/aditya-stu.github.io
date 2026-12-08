@@ -1,5 +1,5 @@
 # Aditya Patro
-I build user-tested AI prototypes that turn complex real-world problems into practical, reliable workflows. I am seeking an entry-level **[AI Product Associate]** role where I can combine rapid AI prototyping, output evaluation, and human-centered design.
+I build user-tested AI prototypes that turn complex real-world problems into practical, reliable workflows. I am seeking an entry-level AI Product Associate role where I can combine rapid AI prototyping, output evaluation, and human-centered design.
 
 [LinkedIn Profile](https://www.linkedin.com/in/aditya-p-5b689b440/)
 
