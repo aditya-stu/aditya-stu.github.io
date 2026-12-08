@@ -9,7 +9,7 @@ I build user-tested AI prototypes that turn complex real-world problems into pra
 **[Launch Live App](https://driver-ready-planner-v-2.replit.app/)** | **[Watch 2-Minute Product Walkthrough](https://youtu.be/Gs0_jAHR7S4)**
 
 ![DriverReady Main Interface](Screenshots/driverready-main.jpg)
-*DriverReady's main diagnostic input screen and visual repair-vs.-earnings report.*
+*DriverReady's main diagnostic input screen*
 
 Rideshare and delivery drivers lose critical income when unexpected vehicle issues strike mid-shift without a fast way to estimate repair costs or downtime. DriverReady is an AI-powered diagnostic and income-loss estimator built for gig drivers that analyzes a vehicle photo or issue description to calculate estimated repair costs, projected lost earnings, and nearby repair shop locations.
 
@@ -26,9 +26,9 @@ When a rideshare driver gets a flat tire or warning light mid-shift, every hour 
 Through moderated **usability testing** with 6 peers and live product demos with 2 external visitors (8 testers total), I identified two friction points and shipped targeted **iterations**:
 
 1. **Clarifying User Inputs:** Testers hesitated on the initial input screen because they were unsure how to format their daily earnings or describe car trouble, so I added an earnings helper description and clickable issue examples.
-   * ![Before Input Screen](screenshots/input-before.png)
+   * ![Before Input Screen](Screenshots/input-before.jpg)
      *Before: Minimal input form without earnings guidance or clickable issue examples.*
-   * ![After Input Screen](screenshots/input-after.png)
+   * ![After Input Screen](Screenshots/input-after.jpg)
      *After: Updated input screen featuring earnings instructions and one-click sample vehicle issues.*
 
 2. **Improving Report Scannability:** Demo visitors asked for clearer visual hierarchy, spacing, and charts, so I redesigned the output screen with color-coded metric cards and a visual chart comparing repair costs against daily earnings.
