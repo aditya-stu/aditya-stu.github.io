@@ -8,7 +8,7 @@ I build user-tested AI prototypes that turn complex real-world problems into pra
 ## AI Venture Project: DriverReady
 **[Launch Live App](https://driver-ready-planner-v-2.replit.app/)** | **[Watch 2-Minute Product Walkthrough](https://youtu.be/Gs0_jAHR7S4)**
 
-![DriverReady Main Interface](screenshots/driverready-main.png)
+![DriverReady Main Interface](screenshots/driverready-main.jpg)
 *DriverReady's main diagnostic input screen and visual repair-vs.-earnings report.*
 
 Rideshare and delivery drivers lose critical income when unexpected vehicle issues strike mid-shift without a fast way to estimate repair costs or downtime. DriverReady is an AI-powered diagnostic and income-loss estimator built for gig drivers that analyzes a vehicle photo or issue description to calculate estimated repair costs, projected lost earnings, and nearby repair shop locations.
