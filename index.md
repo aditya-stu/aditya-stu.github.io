@@ -32,9 +32,9 @@ Through moderated **usability testing** with 6 peers and live product demos with
      *After: Updated input screen featuring earnings instructions and one-click sample vehicle issues.*
 
 2. **Improving Report Scannability:** Demo visitors asked for clearer visual hierarchy, spacing, and charts, so I redesigned the output screen with color-coded metric cards and a visual chart comparing repair costs against daily earnings.
-   * ![Before Report Screen](screenshots/report-before.png)
+   * ![Before Report Screen](Screenshots/report-before.jpg)
      *Before: Text-heavy diagnostic output without visual separation or earnings comparison.*
-   * ![After Report Screen](screenshots/report-after.png)
+   * ![After Report Screen](Screenshots/report-after.jpg)
      *After: Redesigned report featuring color-coded metric cards and a repair-vs.-earnings comparison chart.*
 
 ### Safety, Privacy & AI Governance
